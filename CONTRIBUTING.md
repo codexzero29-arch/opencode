@@ -1,5 +1,5 @@
 # Contributing to OpenCode
-
+ 
 The changes most likely to be accepted are:
 
 - Bug fixes
